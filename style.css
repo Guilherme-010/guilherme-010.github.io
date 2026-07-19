@@ -1,0 +1,54 @@
+body{
+    margin: 5px;
+    background-color: rgb(248, 245, 239);
+}
+
+.nome {
+    font-family: monospace;
+    text-align: center;
+}
+
+.identidade {
+    display: flex;
+    justify-content: center;
+}
+
+#foto {
+    width: 200px;
+    height: auto;
+    margin-right: 15px;
+    border-radius: 15px;
+}
+
+.icon{
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+    justify-content: center;
+    margin-top: 0;
+}
+
+.icon img{
+    width: 25px;
+    height: auto;
+    margin: -5px;
+}
+
+.icon img:hover {
+    transform: scale(1.2);
+}
+
+.identidade h1 {
+    font-size: 3rem;
+    margin-bottom: 5px;
+}
+
+.identidade h2 {
+    font-size: 2rem;
+    margin-top: 5px;
+}
+
+.dados-pessoais {
+    display: flex;
+    flex-direction: column;
+}
