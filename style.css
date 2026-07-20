@@ -72,3 +72,39 @@ strong {
     font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
     font-weight: bolder;
 }
+
+@media (max-width: 768px) {
+    
+    .identidade {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    #foto {
+        margin-right: 0;
+        margin-top: 15px;
+        width: 200px;  /* Tamanho ligeiramente menor para encaixar melhor em telas pequenas */
+        height: 200px;
+    }
+
+    .identidade h1 {
+        font-size: 3rem;
+    }
+
+    .identidade h2 {
+        font-size: 1.5rem;
+    }
+
+    .icon {
+        margin-top: 10px;
+        gap: 20px;
+    }
+
+    .texto {
+        max-width: 100%;
+        margin-top: 25px;
+        padding: 0 15px;
+        font-size: 0.95rem; /* Facilita a leitura no celular */
+    }
+}
