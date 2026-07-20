@@ -73,6 +73,83 @@ strong {
     font-weight: bolder;
 }
 
+.blocoProjeto {
+    max-width: 500px;
+    margin: 50px auto 0 auto;
+    padding: 0 20px;
+}
+
+.blocoProjeto h2 {
+    font-size: 2rem;
+    font-family: monospace;
+    font-weight: bold;
+    text-align: left;
+    
+    margin-left: -10px; 
+}
+
+.blocoProjeto h3 {
+    font-family: monospace;
+    font-size: 1.5rem;
+    margin-bottom: 0;
+}
+
+.blocoProjeto p {
+    font-family: monospace;
+    font-size: 0.9rem;
+}
+
+.projeto {
+    width: 250px;
+    flex-shrink: 0;
+    text-align: center;
+    gap: 15px;
+}
+
+.projeto img {
+    width: 200px;
+    height: auto;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.projeto p {
+    font-size: 14px;
+    line-height: 1.4;
+    white-space: normal;
+    overflow-wrap: break-word;
+}
+
+.lista {
+    /* Truque para fazer o elemento vazar o container e ocupar a tela inteira */
+    width: 100vw;
+    position: relative;
+    left: 50%;
+    right: 50%;
+    margin-left: -50vw;
+    margin-right: -50vw;
+
+    /* Espaçamento interno para os cards não colarem na borda da tela */
+    padding: 16px 20px;
+    box-sizing: border-box;
+
+    display: flex;
+    flex-direction: row;
+    overflow-x: auto;
+    gap: 15px;
+    scroll-behavior: smooth;
+
+    justify-content: safe center;
+
+    -webkit-overflow-scrolling: touch;
+    scroll-snap-type: x mandatory;
+
+    scrollbar-width: thin;
+    scrollbar-color: black white;
+}
+
+
+
 @media (max-width: 768px) {
     
     .identidade {
@@ -108,3 +185,4 @@ strong {
         font-size: 0.95rem; /* Facilita a leitura no celular */
     }
 }
+
