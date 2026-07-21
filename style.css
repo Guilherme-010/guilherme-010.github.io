@@ -77,6 +77,8 @@ strong {
     max-width: 500px;
     margin: 50px auto 0 auto;
     padding: 0 20px;
+
+    margin-bottom: 0;
 }
 
 .blocoProjeto h2 {
@@ -92,11 +94,15 @@ strong {
     font-family: monospace;
     font-size: 1.5rem;
     margin-bottom: 0;
+
+    transition: transform 0.1s ease-in-out;
 }
 
 .blocoProjeto p {
     font-family: monospace;
     font-size: 0.9rem;
+
+    transition: transform 0.1s ease-in-out;
 }
 
 .projeto {
@@ -111,6 +117,13 @@ strong {
     height: auto;
     object-fit: cover;
     border-radius: 15px;
+
+    transition: transform 0.1s ease-in-out, box-shadow 0.1s ease-in-out;
+}
+
+.projeto:hover img{
+    transform: scale(1.1);
+    box-shadow: 5px 5px 10px rgb(92, 92, 92);
 }
 
 .projeto p {
@@ -118,6 +131,13 @@ strong {
     line-height: 1.4;
     white-space: normal;
     overflow-wrap: break-word;
+    color: black;
+}
+
+.projeto:hover h3, 
+.projeto:hover p{
+    transform: scale(1.1);
+    
 }
 
 .lista {
@@ -184,5 +204,48 @@ strong {
         padding: 0 15px;
         font-size: 0.95rem; /* Facilita a leitura no celular */
     }
+
+    .blocoProjeto {
+    padding: 0 15px;
+    margin-top: 35px;
+  }
+
+  .blocoProjeto h2 {
+    font-size: 1.9rem;
+    text-align: center;
+    margin-left: 0;
+  }
+
+  .lista {
+    padding: 12px 15px;
+    gap: 12px;
+  }
+
+  .projeto {
+    width: 200px;
+  }
+
+  .projeto img {
+    width: 185px;
+  }
+
+  .projeto h3 {
+    font-size: 1.2rem;
+  }
+
+  .projeto p {
+    font-size: 13px;
+  }
 }
+
+@media (max-width: 400px) {
+  .projeto {
+    width: 160px;
+  }
+
+  .projeto img {
+    width: 130px;
+  }
+}
+
 
